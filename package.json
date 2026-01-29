@@ -1,0 +1,19 @@
+{
+  "name": "nana",
+  "version": "1.0.0",
+  "description": "Node.js health check API",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js",
+    "dev": "node --watch src/index.js"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "keywords": [],
+  "license": "ISC",
+  "dependencies": {
+    "@aws-sdk/client-s3": "^3.978.0",
+    "express": "^4.21.0"
+  }
+}
